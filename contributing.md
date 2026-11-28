@@ -25,11 +25,9 @@ If contributing via Git is too much for you, **please write me at <https://bsky.
      - `` `03 min` | 📄 | [Title](https://example.com) - One-sentence description.``
      - The description should end in a full stop and be kept short (try to keep each resource on one line, i.e., title and description together not too long).
    - Use the appropriate icon:
-     - 🧵 thread · 📄 article · 📑 article (.pdf) · 📘 book · 📚 collection · 🎥 video · 🎙️ podcast · 🧰 tool
-   - Add the estimated reading time using a word counter
-     (https://quizard.io/tools/word-counter, “Average Reader – 238–240 words per minute”).
-   - Round to whole minutes and keep the style consistent:
-     - `01 min`, `09 min`, `17 min`, `60+min`, or `  ----  ` for tools with no reading time.
+     - 🧵 thread · 📄 article · 📑 article (.pdf) · 📘 book · 📚 collection · 🎥 video · 🎙️ podcast · 🛠️ tool · 🔒︎ paywalled
+   - Estimate reading time from the main text only (excluding references) at 238 words/min (`round(words / 238)`, e.g. via [Quizard Word Counter](https://quizard.io/tools/word-counter)); use actual runtime for videos/podcasts.
+   - Format consistently as `01 min`, `09 min`, `17 min`, `60+min`, or `  ----  ` for tools/templates.
    - Keep entries **sorted by estimated reading time** within each subsection.
    - In each subsection:
      - Articles/threads/blog posts first.
@@ -37,7 +35,14 @@ If contributing via Git is too much for you, **please write me at <https://bsky.
    - Ensure links are correct and not broken.
    - Avoid duplicates and low-quality resources.
 
-4. **Submit a Pull Request** with a clear explanation of what you’re adding or changing.
+4. **Use a descriptive commit message** when adding resources: summarize the count and topics in the first line, then list each added resource with a bare URL (GitHub auto-links plain URLs in commit views but does not render Markdown links):
+   ```text
+   Add 2 resources on preprints and literature reviews
+
+   - Ten Simple Rules for Writing a Literature Review — https://doi.org/10.1371/journal.pcbi.1003149
+   - FAST Principles for Preprint Feedback — https://asapbio.org/focus-areas/peer-review/fast-principles/
+   ```
+5. **Submit a Pull Request** with a clear explanation of what you’re adding or changing.
 
 ## Pull Request Checklist
 

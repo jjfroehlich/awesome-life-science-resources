@@ -57,6 +57,7 @@
   - [General](#general-6)
   - [Peer reviewing](#peer-reviewing)
   - [Response to reviewers](#response-to-reviewers)
+  - [Preprints](#preprints)
 
 - [Career](#career)
   - [Career paths](#career-paths)
@@ -107,9 +108,11 @@
 - `16 min` | 📄 | [Ten simple rules to cultivate belonging...](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1010567) - Inclusiveness in data science teams, applies generally.
 - `20 min` | 📄 | [Ten simple rules to improve academic work–life balance](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1009124) - For individuals and environment. 
 - `20 min` | 📄 | [A field guide to cultivating computational biology](https://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.3001419) - For better integration with biology.
+- `20 min` | 📑 | [The European Code of Conduct for Research Integrity](https://allea.org/wp-content/uploads/2023/06/European-Code-of-Conduct-Revised-Edition-2023.pdf) - EU standards for good research practice and misconduct.
 - `22 min` | 📄 | [Science, narcissism and the quest for visibility](https://febs.onlinelibrary.wiley.com/doi/full/10.1111/febs.14032) - About narcissistic personalities in science.
 - `22 min` | 📑 | [One hundred research rules of the game](https://www.emerald.com/aaaj/article-pdf/32/2/691/11751/aaaj-02-2019-032.pdf) - 100 "rules" for making your research "world class".
 - `26 min` | 📚 | [Modest Advice for Graduate Students ('87)](https://stearnslab.yale.edu/modest-advice) [Acynical Reply ('87)](https://esajournals.onlinelibrary.wiley.com/doi/pdf/10.2307/20166581) [Pragmatic Rebuttal ('94)](https://www.kevintshoemaker.net/pdf/Witz_grad_advice.pdf) - Three essays, 30+yrs old, some truths and insight into thinking of older generations.
+- `28 min` | 📑 | [Living guidelines on the responsible use of generative AI...](https://research-and-innovation.ec.europa.eu/document/download/2b6cf7e5-36ac-41cb-aab5-0d32050143dc_en?filename=ec_rtd_ai-guidelines.pdf) - EU framework for using AI in research.
 - `60+min` | 📘 | [Collaboration & Team Science: Field Guide](https://www.cancer.gov/about-nci/organization/crs/research-initiatives/team-science-field-guide/collaboration-team-science-guide.pdf) - Field guide for members and leaders.
 - `60+min` | 📘 | [🔒︎Managing your Mental Health during your PhD](https://link.springer.com/book/10.1007/978-3-031-14194-2) - Gives tips and examines environments.
 - `60+min` | 📘 | [🔒︎Mastering Your PhD](https://link.springer.com/book/10.1007/978-3-031-11417-5) - Covers many of the topics that one confronts during a PhD.
@@ -211,11 +214,13 @@
 - `02 min` | 🧵 | [McKinsey presentation framework](https://twitter-thread.com/t/1550816018158833667) - Ideas for structure and design of presentations.
 - `03 min` | 📄 | [🔒︎Prioritize the needs of the audience...](https://www.nature.com/articles/d41586-018-06021-z) - A few mental exercises to keep the audience in mind.
 - `04 min` | 📄 | [🔒︎ How to give a bad talk](https://www.nature.com/articles/s41568-026-00954-8) - Common misconceptions and advice on how to fix them.
+- `04 min` | 📄 | [🔒︎Storytelling in research](https://doi.org/10.1038/s41551-018-0202-5) - Why objective data still need an engaging narrative arc.
 - `05 min` | 📄 | [Delivery and Q&A](https://mitcommlab.mit.edu/nse/commkit/delivery-and-qa/) - Tips on delivering a talk.
 - `05 min` | 📄 | [🔒︎How to tell a compelling story in presentations](https://www.nature.com/articles/d41586-021-03603-2) - Main finding in title, and use ‘but’.
 - `05 min` | 📑 | [The David Attenborough style...](https://www.dropbox.com/s/j1vv2baheiduvip/David%20Attenborough%20talk%20technique%202018.pdf?dl=0) - Handout encouraging a storytelling style.
 - `05 min` | 📄 | [Structuring a Slide Presentation](https://mitcommlab.mit.edu/nse/commkit/structuring-a-slide-presentation/) - Advice on how to organise slides.
 - `07 min` | 📄 | [How To Give a Good Talk](https://doi.org/10.1016/j.molcel.2009.10.007) - Commentary on how to give a good talk.
+- `07 min` | 📄 | [🔒︎A step-by-step guide for scientists who hate conference networking](https://www.nature.com/articles/d41586-026-00525-9) - Low-stress tactics for conferences.
 - `09 min` | 📄 | [Some thoughts on how to structure a talk](https://arjun-raj-lab.gitbook.io/arjun-rajs-tools-for-science/how-to-give-a-talk/blog-post-on-how-to-structure-a-talk) - How to structure a talk, advocating narrative structure.
 - `09 min` | 📄 | [Ten Commandments for Giving Talks](https://www.elowitz.caltech.edu/teaching) - General principles (expand the page on the bottom).
 - `10 min` | 📄 | [Slideshow](https://mitcommlab.mit.edu/broad/commkit/slideshow/) - Guidelines on building research slides.
@@ -259,6 +264,7 @@
 ## Reading the literature
 ### General
 - `10 min` | 📄 | [Ten simple rules for reading a scientific paper](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1008032) - Reading papers more effectively.
+- `10 min` | 📄 | [Ten Simple Rules for Writing a Literature Review](https://doi.org/10.1371/journal.pcbi.1003149) - Scoping, organizing, and synthesizing a field critically.
 - `60+min` | 📄 | [Following the scientific literature](https://www.weizmann.ac.il/dept/irb/igor-ulitsky/following-scientific-literature-practical-guide-not-just-computational-biologists) - Practical guide for tracking and reading the scientific literature.
 - `  ----  ` | 🛠️ | [Zotero](https://www.zotero.org/) - Free reference manager to collect, organize, and cite publications.
 - `  ----  ` | 🛠️ | [ZotFile](http://zotfile.com/) - Extension for Zotero for PDF management.
@@ -307,6 +313,8 @@
 ## Writing a thesis
 ### General 
 - `12 min` | 📄 | [Dissertation Structure](https://gradcoach.com/dissertation-structure/) - Overview of the standard dissertation layout.
+- `16 min` | 📄 | [Ten Simple Rules for Finishing Your PhD](https://doi.org/10.1371/journal.pcbi.1003954) - Managing the final stretch, thesis submission, and defense.
+- `60+min` | 📚 | [Viva Survivors](https://viva-survivors.com/) - Practical checklists and advice for PhD defense prep.
 
 ### Intro
 - `09 min` | 📄 | [How to write a PhD thesis introduction](https://www.thephdpeople.com/structuring-your-phd/how-to-write-a-phd-thesis-introduction/) - Background, gap, and questions.
@@ -331,6 +339,7 @@
 - `02 min` | 🧵 | [ERC Starting Grant panelist insights](https://twitter-thread.com/t/1500819473523163136) - How grants are evaluated and how to design good proposals.
 - `03 min` | 🧵 | [NIH grant proposal tips](https://twitter-thread.com/t/1377968830287212545) - Writing clear, well-structured, reviewer-friendly NIH grant proposals.
 - `05 min` | 📄 | [🔒︎A funding adviser’s guide to writing a great grant application](https://www.nature.com/articles/d41586-023-02756-6) - Many are obvious, but unsuccessful applications fail with at least one of these.
+- `05 min` | 📄 | ["10" Commandments for Writing Grants and Fellowships](https://www.elowitz.caltech.edu/teaching) - Framing, logic, and clarity (expand at bottom).
 - `07 min` | 📄 | [🔒︎It takes time and a team to win grants](https://www.nature.com/articles/nj7524-153a) - Advice on grant writing.
 
 
@@ -343,6 +352,8 @@
 - `04 min` | 📄 | [🔒︎How editors edit](https://www.nature.com/articles/s41592-019-0324-z) - How the Nature Methods editorial team evaluates submitted papers.
 - `06 min` | 📄 | [How to reject a rejection](https://clauswilke.com/blog/2017/01/02/how-to-reject-a-rejection/) - How to appeal or resubmit after a journal rejects your paper submission.
 - `08 min` | 📑 | [Simplified Guide to Submitting Your Paper](https://www.cell.com/pb-assets/marketing/multimedia/CrossTalk/TheSimplifiedGuidetoSubmittingYourPaper.pdf) - Advice on Cover Letter and misconceptions.
+- `20 min` | 📑 | [COPE Retraction Guidelines](https://doi.org/10.24318/cope.2019.1.4) - How honest errors or misconduct lead to corrections or retractions.
+- `  ----  ` | 🛠️ | [Think. Check. Submit.](https://thinkchecksubmit.org/journals/) - Checklist for journal trustworthiness.
 
 ### Peer reviewing
 - `02 min` | 🧵 | [My behavior as an author and a reviewer changed...](https://twitter-thread.com/t/1372586602183163905) - Insights about review process and publishing.
@@ -362,6 +373,13 @@
 ### Response to reviewers
 - `05 min` | 📄 | [How to prepare an article for resubmission](https://clauswilke.com/blog/2014/11/16/how-to-prepare-an-article-for-resubmission/) - Handling major revisions and the response letter.
 - `08 min` | 📄 | [Ten simple rules for writing a response to reviewers](https://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1005730) - Writing responses to reviewers.
+
+### Preprints
+- `08 min` | 📄 | [FAST Principles for Preprint Feedback](https://asapbio.org/focus-areas/peer-review/fast-principles/) - Giving constructive preprint feedback.
+- `19 min` | 📄 | [On the value of preprints...](https://doi.org/10.1371/journal.pbio.3000151) - Benefits, myths, and practical advice.
+- `60+min` | 📚 | [ASAPbio Preprint Resource Center](https://asapbio.org/preprint-info) - Guides on licensing, journal policies, and "scooping".
+- `  ----  ` | 🛠️ | [PREreview](https://prereview.org/) - Open platform for community peer review of preprints.
+- `  ----  ` | 🛠️ | [Review Commons](https://www.reviewcommons.org/) - Journal-independent peer review of preprints.
 
 
 
