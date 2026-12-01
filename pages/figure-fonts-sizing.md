@@ -16,8 +16,10 @@ Work in vector graphics programs (Inkscape, Adobe Illustrator).
   - **Embed fonts** in PDF/EPS exports.
 
 - **Font size (at final print size)**  
-  - **7 pt** for axis labels, tick labels, and legends.  
-  - **≥ 6 pt** minimum anywhere (never smaller).  
+  - Keep **1 uniform size (or at most 2 sizes)** across all plot and diagram text (avoid 3+ software-default sizes):  
+    - **1-size default (recommended):** **6 pt** for all axis titles, tick labels, legends, annotations, and diagram labels *(6.5 pt if spacious)*.  
+    - **2-size option:** **6.5 pt** for panel/axis titles and facet headers; **5.5 pt** for tick labels, legends, and dense annotations *(or **7 + 6 pt** if a venue strictly enforces a 6 pt minimum)*.  
+  - **≥ 5 pt** absolute legibility floor (stay **≥ 6 pt** when strict cross-journal portability is needed without tweaks).  
   - **8 pt bold, upright** for panel letters (A, B, C or a, b, c depending on journal).  
 
 - **Line weight**  
@@ -53,4 +55,4 @@ This table is *not* a full spec; it just shows why the defaults above are “saf
 
 - These are **design defaults**, not a replacement for each journal’s author guidelines.  
 - Always **check the target journal’s current instructions for authors** before final submission.  
-- If you stick to the defaults above (Arial/Helvetica, 7–8 pt text, ≥0.5 pt lines, RGB, 300/600/1200 dpi, column widths), your figures will usually need only minor tweaks when you move between journals.
+- While written journal ranges often span 5–8 pt, published multi-panel figures typically sit around **5–6.5 pt** (making 7 pt an upper ceiling rather than the norm). Sticking to **Arial/Helvetica**, **6 pt** uniform (or **6.5 / 5.5 pt** two-tier) text, **8 pt bold** panel letters, **≥ 0.5 pt** lines, **RGB**, and exact **column widths** keeps figures readable and portable across journals with minimal tweaks.
