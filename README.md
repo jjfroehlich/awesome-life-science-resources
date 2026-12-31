@@ -157,7 +157,8 @@
 - `60+min` | 📘 | [Making the Right Moves](http://www.hhmi.org/developing-scientists/making-right-moves) - 200+ pages, applying, management, lab organization, mentorship. 
 - `60+min` | 📘 | [The Human Side of Lab Leadership](https://zenodo.org/records/19039279) - 60+ pages, hiring, mentorship, performance. With forms. 
 - `60+min` | 📚 | [Lab Management Guides](https://www.bwfund.org/career-tools/?career_tool_type=lab-management-guides) - Two lab management guides.
-- `  ----  ` | 🛠️ | [Example group websites](pages/research-group-websites.md) - A collection of noteworthy research group websites. 
+- `  ----  ` | 🛠️ | [Example group websites](pages/research-group-websites.md) - A collection of noteworthy research group websites.
+- `  ----  ` | 🛠️ | [Labweave Shared Wet-Lab & Core/CRO Pricing Directory](https://labweave.co/labs/space) - Open CC BY 4.0 directory of 140 US & EU shared wet labs/incubators and external assay rates across 966 university cores and CROs. 
 
 ### Lab manual
 - `04 min` | 📄 | [🔒︎The key to a happy lab life is in the manual](https://www.nature.com/articles/d41586-018-06167-w) - Save time and promote a positive lab culture.
